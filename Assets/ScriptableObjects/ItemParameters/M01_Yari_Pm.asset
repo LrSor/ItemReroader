@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7addd197018a58a47b2bccce2ff8b1f3, type: 3}
+  m_Name: M01_Yari_Pm
+  m_EditorClassIdentifier: 
+  _knockbackForce: 15
+  _stanValue: 1
+  _weight: 3
+  _itemBuffs:
+  - {fileID: 11400000, guid: 840b38e1719ec314cb24eabd6702ef1c, type: 2}
+  - {fileID: 11400000, guid: b71cdc9e572a6514c99caf954ca4bcd6, type: 2}
+  - {fileID: 11400000, guid: 15486eb05848df946bd12c2ea39534d5, type: 2}
+  _itemEffects: []
+  references:
+    version: 2
+    RefIds: []

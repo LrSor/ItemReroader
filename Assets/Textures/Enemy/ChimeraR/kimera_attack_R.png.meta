@@ -1,0 +1,1523 @@
+fileFormatVersion: 2
+guid: af5a1c5b57b0253449158e45ac5b2474
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 70
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kimera_attack_R_0
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1439
+        width: 280
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef2c0be1122205744b1791f7d4bcd3f4
+      internalID: -845990994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_1
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1439
+        width: 281
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 511517a37bb4bcd458050202a5111153
+      internalID: 959151285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_2
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1439
+        width: 285
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7320b503d7e0bd4fae03dea12b7fe94
+      internalID: 1230564007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_3
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 1439
+        width: 288
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da185e989feeb0f4d8dffc1b4bd85d65
+      internalID: -2109021587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_4
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 1439
+        width: 289
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 364ddedea14b24e459fd0f4e7719b835
+      internalID: -1524233845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_5
+      rect:
+        serializedVersion: 2
+        x: 2474
+        y: 1439
+        width: 287
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9defed6a363d43045adec40257872651
+      internalID: -567008902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_6
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 1439
+        width: 279
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 678c0ffabee769a429a86a8de0a1922a
+      internalID: 440818857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_7
+      rect:
+        serializedVersion: 2
+        x: 3432
+        y: 1439
+        width: 265
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1338d3ee65252374d89a78499edb1339
+      internalID: 295323347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_8
+      rect:
+        serializedVersion: 2
+        x: 3915
+        y: 1439
+        width: 248
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dee7e5eaf520dfd4aa95b7c160743325
+      internalID: 413012450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_9
+      rect:
+        serializedVersion: 2
+        x: 4401
+        y: 1439
+        width: 240
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0fcada9909017b4da65fa47c85b5084
+      internalID: 1597526272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_10
+      rect:
+        serializedVersion: 2
+        x: 4886
+        y: 1439
+        width: 240
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49441a52531ac6447b5025b9c5a208cb
+      internalID: 2021307934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_11
+      rect:
+        serializedVersion: 2
+        x: 5370
+        y: 1439
+        width: 242
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75605ebb216bc4349a2297ec240ffe35
+      internalID: -1143509154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_12
+      rect:
+        serializedVersion: 2
+        x: 5853
+        y: 1439
+        width: 241
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b7d33fb1af4c344a64e42047d21788
+      internalID: 335012183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_13
+      rect:
+        serializedVersion: 2
+        x: 6333
+        y: 1439
+        width: 239
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 397cf80cea069bf4082ae20435d530da
+      internalID: 1052607762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_14
+      rect:
+        serializedVersion: 2
+        x: 6813
+        y: 1439
+        width: 237
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01ead33e8f8f4df4481f4431ef555cda
+      internalID: -833587230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 982
+        width: 234
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0c047b1c47ef52479f8d9de82d3dc01
+      internalID: -896606779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_16
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 993
+        width: 242
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e518e284e2369de40b90aa47f1a480cd
+      internalID: -1184488185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_17
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 991
+        width: 257
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 987e9c9d3944b2f4294f6d682741f513
+      internalID: -1747751810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_18
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 991
+        width: 276
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62206e6faa2bc44f9ec4f7c34385d28
+      internalID: 644078269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_19
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 992
+        width: 292
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc89d7c19235584cb9142b79fc6bbfb
+      internalID: -240376103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_20
+      rect:
+        serializedVersion: 2
+        x: 2478
+        y: 994
+        width: 301
+        height: 325
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0525c7d222a86ca40946e3d8dc6a0ca1
+      internalID: 451286943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_21
+      rect:
+        serializedVersion: 2
+        x: 2958
+        y: 996
+        width: 301
+        height: 326
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 095153b55159d6a43acf3cf783240dc7
+      internalID: -1087379198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_22
+      rect:
+        serializedVersion: 2
+        x: 3440
+        y: 1000
+        width: 296
+        height: 325
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84eda62e82bc78c4f8e7c6fe23f53506
+      internalID: 288300657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_23
+      rect:
+        serializedVersion: 2
+        x: 3923
+        y: 1004
+        width: 289
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e27ab196d06fcbd46b2b6fea3b514d0e
+      internalID: 744536230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_24
+      rect:
+        serializedVersion: 2
+        x: 4403
+        y: 1007
+        width: 286
+        height: 325
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99544c3991f65f146bb62d1de5a490c3
+      internalID: 1707414028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_25
+      rect:
+        serializedVersion: 2
+        x: 4882
+        y: 1010
+        width: 285
+        height: 325
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66ed43e795cfa1546a64e8c09eee292b
+      internalID: 2042719520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_26
+      rect:
+        serializedVersion: 2
+        x: 5360
+        y: 1015
+        width: 288
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5aa04d0eb0a50347b5b3cdfe17247f0
+      internalID: 1287010892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_27
+      rect:
+        serializedVersion: 2
+        x: 5838
+        y: 1020
+        width: 290
+        height: 327
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d92583ab81efc54ab11b56caa3aadaf
+      internalID: -484950252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_28
+      rect:
+        serializedVersion: 2
+        x: 6315
+        y: 1022
+        width: 294
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe0f2f8c587e97640b99d9dd3c398c9e
+      internalID: -2025367547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_29
+      rect:
+        serializedVersion: 2
+        x: 6794
+        y: 1025
+        width: 295
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c12f7fa9993bedc468dbde3f7bf54876
+      internalID: -1510079684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_30
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 550
+        width: 299
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7164f2fb86d357a48a1079b3502b32cd
+      internalID: 146219526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_31
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 555
+        width: 299
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f828dea54506c4998ca29bd1705d87
+      internalID: 639856658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_32
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 561
+        width: 299
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eac858dab6f37a4ba0fdf5aaa972f8d
+      internalID: -1157963185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_33
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 567
+        width: 297
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4636dde803eff4d47ae1b8a9cec506c0
+      internalID: 2112149435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_34
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 572
+        width: 294
+        height: 329
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70e4acd2c5a7e14c889aaaee6682cc2
+      internalID: -316533610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_35
+      rect:
+        serializedVersion: 2
+        x: 2486
+        y: 574
+        width: 290
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f3ab8096f932342af4f900ee83cd39
+      internalID: 1580941702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_36
+      rect:
+        serializedVersion: 2
+        x: 2968
+        y: 572
+        width: 287
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a2e12bbea01ae4b8d671b8684a772d
+      internalID: 1285081408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_37
+      rect:
+        serializedVersion: 2
+        x: 3451
+        y: 572
+        width: 282
+        height: 353
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a89207d3c7285458e2ec083e0c1ea6
+      internalID: 468798654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_38
+      rect:
+        serializedVersion: 2
+        x: 3934
+        y: 571
+        width: 275
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f18ab649613fada4281a1781bb0ff1ec
+      internalID: 1569227356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_39
+      rect:
+        serializedVersion: 2
+        x: 4410
+        y: 570
+        width: 272
+        height: 376
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d07758a431e61d43b59aa6b35e17c5c
+      internalID: -1186254919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_40
+      rect:
+        serializedVersion: 2
+        x: 4885
+        y: 566
+        width: 270
+        height: 387
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6065d30912054d54bbba1aedb4e44aad
+      internalID: 266983923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_41
+      rect:
+        serializedVersion: 2
+        x: 5364
+        y: 527
+        width: 274
+        height: 333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfeafb8835edbda4bace228e91aa4f89
+      internalID: -8582975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_42
+      rect:
+        serializedVersion: 2
+        x: 5844
+        y: 490
+        width: 284
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01e1de767b436e445a075fd921a982b2
+      internalID: -629886572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_43
+      rect:
+        serializedVersion: 2
+        x: 6324
+        y: 479
+        width: 289
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81987ef03b4cc794197829bcbaa7bf5a
+      internalID: 756873773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_44
+      rect:
+        serializedVersion: 2
+        x: 6814
+        y: 479
+        width: 283
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0bf7a1709361648bdf1b1b6b51226f
+      internalID: 1085183226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_45
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 0
+        width: 276
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57cf8c972fd6e2c459a952a092c14894
+      internalID: 1087590691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_46
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 0
+        width: 266
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a2f5e17d462b74dae63bcaf15400f9
+      internalID: 1256956829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_47
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 0
+        width: 266
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7f6ec7f53e42174da493a7b08ab7800
+      internalID: 1669686813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_48
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 0
+        width: 277
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf48e5bfaf041b34ca298876dbca2cac
+      internalID: -2063373737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_49
+      rect:
+        serializedVersion: 2
+        x: 2052
+        y: 0
+        width: 249
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f7773530e538a948b421fe07efd929e
+      internalID: 1474243526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_50
+      rect:
+        serializedVersion: 2
+        x: 2563
+        y: 0
+        width: 220
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 434861f1d29c94040ab7505eb35888e3
+      internalID: -1786389142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_51
+      rect:
+        serializedVersion: 2
+        x: 3050
+        y: 0
+        width: 220
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e670daaf17cc764a9cb009696c821e8
+      internalID: -1858382509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_52
+      rect:
+        serializedVersion: 2
+        x: 3534
+        y: 0
+        width: 223
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34dcc8537db790c4383f8c8fba3e0ae5
+      internalID: -1918035588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_53
+      rect:
+        serializedVersion: 2
+        x: 3987
+        y: 0
+        width: 254
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38115e0f48520df449002b801e827f5f
+      internalID: -1829254826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_54
+      rect:
+        serializedVersion: 2
+        x: 4431
+        y: 0
+        width: 290
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a526bff0aa9637f4fb8f348ebc1216c7
+      internalID: -1351327632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_55
+      rect:
+        serializedVersion: 2
+        x: 4880
+        y: 0
+        width: 318
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f37bce611752a148adf817e5043b049
+      internalID: -687373696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_56
+      rect:
+        serializedVersion: 2
+        x: 5359
+        y: 0
+        width: 324
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a3b28c978a48e4994647afd3327b73
+      internalID: 1807006930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_57
+      rect:
+        serializedVersion: 2
+        x: 5851
+        y: 0
+        width: 310
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20e277cbe39b153458a262769ab911a7
+      internalID: -983036620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_58
+      rect:
+        serializedVersion: 2
+        x: 6343
+        y: 0
+        width: 290
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 633bf915899de784e9d582103d2006c5
+      internalID: -256619677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_attack_R_59
+      rect:
+        serializedVersion: 2
+        x: 6828
+        y: 0
+        width: 280
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 748b9057090494b4a9e1b51d7a87f6b3
+      internalID: -97949898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8196631f026e69248b476e020663d0a5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kimera_attack_R_0: -845990994
+      kimera_attack_R_1: 959151285
+      kimera_attack_R_10: 2021307934
+      kimera_attack_R_11: -1143509154
+      kimera_attack_R_12: 335012183
+      kimera_attack_R_13: 1052607762
+      kimera_attack_R_14: -833587230
+      kimera_attack_R_15: -896606779
+      kimera_attack_R_16: -1184488185
+      kimera_attack_R_17: -1747751810
+      kimera_attack_R_18: 644078269
+      kimera_attack_R_19: -240376103
+      kimera_attack_R_2: 1230564007
+      kimera_attack_R_20: 451286943
+      kimera_attack_R_21: -1087379198
+      kimera_attack_R_22: 288300657
+      kimera_attack_R_23: 744536230
+      kimera_attack_R_24: 1707414028
+      kimera_attack_R_25: 2042719520
+      kimera_attack_R_26: 1287010892
+      kimera_attack_R_27: -484950252
+      kimera_attack_R_28: -2025367547
+      kimera_attack_R_29: -1510079684
+      kimera_attack_R_3: -2109021587
+      kimera_attack_R_30: 146219526
+      kimera_attack_R_31: 639856658
+      kimera_attack_R_32: -1157963185
+      kimera_attack_R_33: 2112149435
+      kimera_attack_R_34: -316533610
+      kimera_attack_R_35: 1580941702
+      kimera_attack_R_36: 1285081408
+      kimera_attack_R_37: 468798654
+      kimera_attack_R_38: 1569227356
+      kimera_attack_R_39: -1186254919
+      kimera_attack_R_4: -1524233845
+      kimera_attack_R_40: 266983923
+      kimera_attack_R_41: -8582975
+      kimera_attack_R_42: -629886572
+      kimera_attack_R_43: 756873773
+      kimera_attack_R_44: 1085183226
+      kimera_attack_R_45: 1087590691
+      kimera_attack_R_46: 1256956829
+      kimera_attack_R_47: 1669686813
+      kimera_attack_R_48: -2063373737
+      kimera_attack_R_49: 1474243526
+      kimera_attack_R_5: -567008902
+      kimera_attack_R_50: -1786389142
+      kimera_attack_R_51: -1858382509
+      kimera_attack_R_52: -1918035588
+      kimera_attack_R_53: -1829254826
+      kimera_attack_R_54: -1351327632
+      kimera_attack_R_55: -687373696
+      kimera_attack_R_56: 1807006930
+      kimera_attack_R_57: -983036620
+      kimera_attack_R_58: -256619677
+      kimera_attack_R_59: -97949898
+      kimera_attack_R_6: 440818857
+      kimera_attack_R_7: 295323347
+      kimera_attack_R_8: 413012450
+      kimera_attack_R_9: 1597526272
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

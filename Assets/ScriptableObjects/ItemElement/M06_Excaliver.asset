@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebcdd7bfb9a9072459e7a895086a3bd2, type: 3}
+  m_Name: M06_Excaliver
+  m_EditorClassIdentifier: 
+  ElementObject:
+  - {fileID: 11400000, guid: 45459e9bec8834342bf63c65b5529665, type: 2}
+  - {fileID: 11400000, guid: be6438923b53db9448a922ed0cc8ff7a, type: 2}
+  - {fileID: 11400000, guid: 63c48a0399f6d654c986640ffc167bcf, type: 2}
+  ElementPosition:
+  - {x: 0, y: 2}
+  - {x: -2, y: 0}
+  - {x: -1, y: -2}
+  - {x: 2, y: -1}

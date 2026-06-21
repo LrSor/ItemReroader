@@ -1,0 +1,833 @@
+fileFormatVersion: 2
+guid: d6b374b9a1aeeea48974b55754c8a164
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kimera_aruki1_R_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 480
+        width: 397
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e7c45c38c05844e9ce1f30a75abcfe
+      internalID: 1284316370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_1
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 480
+        width: 403
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 837d30341cbce6943adee6be0347f836
+      internalID: -777917666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_2
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 480
+        width: 409
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c43176f98e11f0f42943a02ca7a506d7
+      internalID: -646408508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_3
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 480
+        width: 420
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0969b99a961f71041a4e296375866c3d
+      internalID: -130017373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_4
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 480
+        width: 430
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e162e4f845eac984cbcba2f98179e668
+      internalID: -852333050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_5
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 480
+        width: 425
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a67bc8c1a7b9f0d4cac2a782ff1f5f63
+      internalID: -1530513541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_6
+      rect:
+        serializedVersion: 2
+        x: 2902
+        y: 480
+        width: 410
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dd6771191d308f429196c8129d985e0
+      internalID: 599865953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_7
+      rect:
+        serializedVersion: 2
+        x: 3395
+        y: 480
+        width: 409
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6846ec6d451b3264eac574cbaee58bb6
+      internalID: -1033147738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_8
+      rect:
+        serializedVersion: 2
+        x: 3882
+        y: 480
+        width: 411
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8fbeac338a2d6e46a2765fb0f276101
+      internalID: -1436143548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_9
+      rect:
+        serializedVersion: 2
+        x: 4362
+        y: 480
+        width: 412
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8db1cd2d6c3801942ba06c1e24e68064
+      internalID: 151560134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_10
+      rect:
+        serializedVersion: 2
+        x: 4847
+        y: 480
+        width: 404
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0e57f931dd4a914d850490784607604
+      internalID: 435031260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_11
+      rect:
+        serializedVersion: 2
+        x: 5341
+        y: 480
+        width: 388
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f90b1781d643e9542a5c2974d9196f7f
+      internalID: -863471895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_12
+      rect:
+        serializedVersion: 2
+        x: 5839
+        y: 480
+        width: 372
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d752f7b33e03e194b95481df10d11fab
+      internalID: 961146324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_13
+      rect:
+        serializedVersion: 2
+        x: 6336
+        y: 480
+        width: 357
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fafc3bc75f7d134b86369583c07171e
+      internalID: -652325879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_14
+      rect:
+        serializedVersion: 2
+        x: 6835
+        y: 480
+        width: 342
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb546cc27abbdf49b72cc0df34bd2da
+      internalID: 907191373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_15
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 0
+        width: 333
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58df1617dba59da48bc1ede1c6ed84bc
+      internalID: -1664596856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_16
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 333
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a588239853a17894c83962472bb2a805
+      internalID: -722794695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_17
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 0
+        width: 335
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceecc3d1fb8d5034d8d05abe71b9bad3
+      internalID: 1681229941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_18
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 0
+        width: 335
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f64dd8c54ba7d24a95d53791ee31d55
+      internalID: 523010811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_19
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 0
+        width: 337
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 016a2fce183c20c4cb9b65fbd22b4486
+      internalID: -1795785728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_20
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 0
+        width: 336
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7231351ed318bc45aba0a8283958c10
+      internalID: -1611765407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_21
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 0
+        width: 332
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e3184d9b1932c543ac5fbea1bef3d2a
+      internalID: -1209624867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_22
+      rect:
+        serializedVersion: 2
+        x: 3466
+        y: 0
+        width: 328
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75178f2b432b5d64097c59f790bf3c31
+      internalID: 1719861230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_23
+      rect:
+        serializedVersion: 2
+        x: 3957
+        y: 0
+        width: 332
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b920e08e45631f429c679bf3bc5d401
+      internalID: -952752867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_24
+      rect:
+        serializedVersion: 2
+        x: 4445
+        y: 0
+        width: 342
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e009e93c648c57649a0235d2c2b6648e
+      internalID: -1041494679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_25
+      rect:
+        serializedVersion: 2
+        x: 4927
+        y: 0
+        width: 350
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccda686b6916bcb41bbb3edccfa8d442
+      internalID: 110689323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_26
+      rect:
+        serializedVersion: 2
+        x: 5394
+        y: 0
+        width: 355
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b54bef51dd0daf54cbe5e4d735a939b6
+      internalID: 1909629821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_27
+      rect:
+        serializedVersion: 2
+        x: 5849
+        y: 0
+        width: 379
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b28b7f5d890dfa4ba2b331e1269bff2
+      internalID: -1699946707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_28
+      rect:
+        serializedVersion: 2
+        x: 6304
+        y: 0
+        width: 396
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa21d3c2330189147a1d4782b18d1593
+      internalID: -871894743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kimera_aruki1_R_29
+      rect:
+        serializedVersion: 2
+        x: 6773
+        y: 0
+        width: 398
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a586bc6ffafbb4186b9ae2a919e5b4
+      internalID: -1639068208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2b537bf5a5203574e95785d98f5a4d40
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kimera_aruki1_R_0: 1284316370
+      kimera_aruki1_R_1: -777917666
+      kimera_aruki1_R_10: 435031260
+      kimera_aruki1_R_11: -863471895
+      kimera_aruki1_R_12: 961146324
+      kimera_aruki1_R_13: -652325879
+      kimera_aruki1_R_14: 907191373
+      kimera_aruki1_R_15: -1664596856
+      kimera_aruki1_R_16: -722794695
+      kimera_aruki1_R_17: 1681229941
+      kimera_aruki1_R_18: 523010811
+      kimera_aruki1_R_19: -1795785728
+      kimera_aruki1_R_2: -646408508
+      kimera_aruki1_R_20: -1611765407
+      kimera_aruki1_R_21: -1209624867
+      kimera_aruki1_R_22: 1719861230
+      kimera_aruki1_R_23: -952752867
+      kimera_aruki1_R_24: -1041494679
+      kimera_aruki1_R_25: 110689323
+      kimera_aruki1_R_26: 1909629821
+      kimera_aruki1_R_27: -1699946707
+      kimera_aruki1_R_28: -871894743
+      kimera_aruki1_R_29: -1639068208
+      kimera_aruki1_R_3: -130017373
+      kimera_aruki1_R_4: -852333050
+      kimera_aruki1_R_5: -1530513541
+      kimera_aruki1_R_6: 599865953
+      kimera_aruki1_R_7: -1033147738
+      kimera_aruki1_R_8: -1436143548
+      kimera_aruki1_R_9: 151560134
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

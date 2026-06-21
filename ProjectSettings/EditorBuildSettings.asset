@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/Debug/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Debug/Kaito/TitleScene.unity
+    guid: 44d303e116777cb4dad97f5aedab145e
+  - enabled: 1
+    path: Assets/Scenes/ReleaseBuild/TutorialScene.unity
+    guid: c16478fee0e0fd646acfd068c7346ae8
+  - enabled: 1
+    path: Assets/Scenes/ReleaseBuild/SecondStageScene.unity
+    guid: c426ce8f551fac6429ce3e8488c5cb5f
+  - enabled: 1
+    path: Assets/Scenes/ReleaseBuild/ThirdStageScene.unity
+    guid: 4ce52ffdf7a54bd4ab7c618c1d01ba14
+  - enabled: 1
+    path: Assets/Scenes/ReleaseBuild/FourthStageScene.unity
+    guid: 0f7100e1f5d289b429cc84c23d6e736f
+  - enabled: 1
+    path: Assets/Scenes/ReleaseBuild/LastStageScene.unity
+    guid: d6d5ed7aad21bc04c9c6f236082f1ebf
+  - enabled: 1
+    path: Assets/Scenes/Debug/Kaito/ResultScene.unity
+    guid: 9dde59983487c7640ac5a54948d75555
+  - enabled: 1
+    path: Assets/Scenes/Debug/Uesugi/Reward_Test.unity
+    guid: 2ecb67ee16f4613409c7ddac0cc15d87
+  - enabled: 0
+    path: Assets/Scenes/Debug/Kaito/Kaito_TestGameScene.unity
+    guid: 1768203e28abbc34ebab3de4503cf76b
+  - enabled: 0
+    path: Assets/Scenes/Debug/Uesugi/Uesugi_TestScene02.unity
+    guid: 430e6a7695b41864cb614f09cace3f0c
+  - enabled: 0
+    path: Assets/Scenes/Debug/Uesugi/Uesugi_TestScene03.unity
+    guid: 81f46a7b3121a9646a1b96a57ae30d25
+  - enabled: 0
+    path: Assets/Scenes/Debug/Kumei/junnbi.unity
+    guid: 363333b8da81dcc42a87dc67346d6ffe
+  - enabled: 0
+    path: Assets/Scenes/Debug/Kumei/Game01.unity
+    guid: b8ac93bc167c0a042b034fdea062b79a
+  - enabled: 0
+    path: Assets/Scenes/Debug/Kumei/Game02.unity
+    guid: 8b8c5c3a13928914797bce5e06e7db28
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

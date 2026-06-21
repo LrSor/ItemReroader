@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: feaded940c7fe7b46b2f473177caaa1e, type: 3}
+  m_Name: M07
+  m_EditorClassIdentifier: 
+  width: 3
+  height: 3
+  RemovePosition:
+  - {x: 1, y: 0}
+  itemIcon: {fileID: 21300000, guid: 454880bc1c4e6c44f91847a45cad79d6, type: 3}
+  throwItem: 1
+  number: 6
+  _itemParameter: {fileID: 11400000, guid: daf57e0da6815f340802ec6353029261, type: 2}
